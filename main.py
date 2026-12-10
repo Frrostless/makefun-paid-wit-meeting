@@ -4,14 +4,14 @@
 The brief rewards a one-line excuse for walking into a meeting late:
 a real twist over a bolted-on pun, a line that lands said out loud in
 the doorway, something a colleague might actually try, from a corner
-of the situation nobody has mined yet. Version 1, revised: the
-latecomer was punctual in the empty room next door, waiting for
-everyone else, and turns the lateness back on the room.
+of the situation nobody has mined yet. Version 2, revised: his name
+came through the door, and he waited outside to hear how his own
+review ended before walking in.
 """
 
 LINE = (
-    "I was on time \u2014 in the empty room next door, "
-    "waiting for all of you. You were late."
+    "I heard my name through the door and waited to hear "
+    "how it ended. Apparently I'm doing great."
 )
 
 
