@@ -4,12 +4,14 @@
 The brief rewards a one-line excuse for walking into a meeting late:
 a real twist over a bolted-on pun, a line that lands said out loud in
 the doorway, something a colleague might actually try, from a corner
-of the situation nobody has mined yet. Version 6, revised: IT reset
-his password in nine minutes and the temporary one, welcome1, felt
-personal.
+of the situation nobody has mined yet. Version 7, draft: three clocks
+disagree on the way in, and he sided with the kindest one.
 """
 
-LINE = "IT reset my password in nine minutes; the temporary one was 'welcome1', which felt personal."
+LINE = (
+    "Three clocks between here and my desk said 9:02, 9:05 and 9:11. "
+    "I picked the kindest one and hurried."
+)
 
 
 def main() -> None:
