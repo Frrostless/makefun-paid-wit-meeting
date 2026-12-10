@@ -4,13 +4,13 @@
 The brief rewards a one-line excuse for walking into a meeting late:
 a real twist over a bolted-on pun, a line that lands said out loud in
 the doorway, something a colleague might actually try, from a corner
-of the situation nobody has mined yet. Version 2: overheard through
-the door, waiting to hear how his own review ended.
+of the situation nobody has mined yet. Version 3: the quick question
+in the hall that became the meeting before the meeting.
 """
 
 LINE = (
-    "I heard my name through the door and waited to hear "
-    "how it ended. Apparently I'm doing great."
+    "Sorry \u2014 a 'quick question' in the hall became the "
+    "meeting before the meeting. It had action items."
 )
 
 
