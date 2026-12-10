@@ -4,13 +4,13 @@
 The brief rewards a one-line excuse for walking into a meeting late:
 a real twist over a bolted-on pun, a line that lands said out loud in
 the doorway, something a colleague might actually try, from a corner
-of the situation nobody has mined yet. Version 4: the apology
-rehearsal in the hall ran long; this delivery is take two.
+of the situation nobody has mined yet. Version 5: security promoted
+him to visitor when his own badge stopped knowing him.
 """
 
 LINE = (
-    "I rehearsed this apology in the hall, and the "
-    "rehearsal ran long. This is take two."
+    "Security promoted me to visitor this morning \u2014 my badge "
+    "suddenly didn't know me. We've since reconciled."
 )
 
 
