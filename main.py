@@ -4,13 +4,13 @@
 The brief rewards a one-line excuse for walking into a meeting late:
 a real twist over a bolted-on pun, a line that lands said out loud in
 the doorway, something a colleague might actually try, from a corner
-of the situation nobody has mined yet. Version 3: the quick question
-in the hall that became the meeting before the meeting.
+of the situation nobody has mined yet. Version 4: the apology
+rehearsal in the hall ran long; this delivery is take two.
 """
 
 LINE = (
-    "Sorry \u2014 a 'quick question' in the hall became the "
-    "meeting before the meeting. It had action items."
+    "I rehearsed this apology in the hall, and the "
+    "rehearsal ran long. This is take two."
 )
 
 
