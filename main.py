@@ -4,15 +4,12 @@
 The brief rewards a one-line excuse for walking into a meeting late:
 a real twist over a bolted-on pun, a line that lands said out loud in
 the doorway, something a colleague might actually try, from a corner
-of the situation nobody has mined yet. Version 5, revised: security
-promoted him to visitor in the morning when his own badge stopped
-knowing him; the two have since reconciled.
+of the situation nobody has mined yet. Version 6, revised: IT reset
+his password in nine minutes and the temporary one, welcome1, felt
+personal.
 """
 
-LINE = (
-    "Security promoted me to visitor this morning \u2014 my badge "
-    "suddenly didn't know me. We've since reconciled."
-)
+LINE = "IT reset my password in nine minutes; the temporary one was 'welcome1', which felt personal."
 
 
 def main() -> None:
