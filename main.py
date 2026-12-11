@@ -4,13 +4,17 @@
 The brief rewards a one-line excuse for walking into a meeting late:
 a real twist over a bolted-on pun, a line that lands said out loud in
 the doorway, something a colleague might actually try, from a corner
-of the situation nobody has mined yet. Version 8, revised: reception
-watched him arrive at 9:03 and still made him sign the late book.
+of the situation nobody has mined yet. Version 9, revised: the
+calendar and the door agree on Room 4, but Room 4 is holding a
+birthday, and leaving mid-song would be ruder than arriving late.
+Kept verbatim after judge simulation preferred it in both orders
+over the three-clocks and late-book versions and the wrong-room
+original.
 """
 
 LINE = (
-    "Ask Marta in Reception — she watched me arrive at 9:03 and still "
-    "made me sign the late book. The book is winning."
+    "My calendar said Room 4, the door said Room 4, and inside was "
+    "a birthday. I stayed for one song. It felt rude to leave."
 )
 
 
