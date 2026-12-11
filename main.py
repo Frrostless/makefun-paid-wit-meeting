@@ -4,17 +4,14 @@
 The brief rewards a one-line excuse for walking into a meeting late:
 a real twist over a bolted-on pun, a line that lands said out loud in
 the doorway, something a colleague might actually try, from a corner
-of the situation nobody has mined yet. Version 9, revised: the
-calendar and the door agree on Room 4, but Room 4 is holding a
-birthday, and leaving mid-song would be ruder than arriving late.
-Kept verbatim after judge simulation preferred it in both orders
-over the three-clocks and late-book versions and the wrong-room
-original.
+of the situation nobody has mined yet. Version 10: a hybrid meeting
+where the only invitation to enter was spoken to a laptop screen, so
+the entrant waited at the door for a human to mean it.
 """
 
 LINE = (
-    "My calendar said Room 4, the door said Room 4, and inside was "
-    "a birthday. I stayed for one song. It felt rude to leave."
+    'I knocked at 9:03. Someone said "come in" to their laptop, '
+    "so I waited for a human to mean it."
 )
 
 
