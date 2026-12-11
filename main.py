@@ -4,9 +4,9 @@
 The brief rewards a one-line excuse for walking into a meeting late:
 a real twist over a bolted-on pun, a line that lands said out loud in
 the doorway, something a colleague might actually try, from a corner
-of the situation nobody has mined yet. Version 10: a hybrid meeting
-where the only invitation to enter was spoken to a laptop screen, so
-the entrant waited at the door for a human to mean it.
+of the situation nobody has mined yet. Version 10, revised: a hybrid meeting where the only invitation to
+enter was spoken to a laptop screen, so the entrant waited at the
+door for a human to mean it. The line itself is kept verbatim.
 """
 
 LINE = (
